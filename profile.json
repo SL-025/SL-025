@@ -1,0 +1,78 @@
+{
+  "username": "SL-025",
+  "name": "Shubham Limbachiya",
+  "accent": "#d7ff3c",
+  "roles": [
+    "AI Engineer",
+    "ML Engineer",
+    "Software Engineer"
+  ],
+  "chips": [
+    "HackSLU 2026 winner",
+    "Google DevFest finalist"
+  ],
+  "headlines": [
+    "I build AI with guardrails and break it before production can.",
+    "RAG, multi-agent pipelines and computer vision.",
+    "From a 24-hour hackathon to live customers."
+  ],
+  "about": "AI, ML and software engineer with an M.S. in Artificial Intelligence. I cut a client team's manual effort by 60% with a RAG assistant on AWS Bedrock, and lifted user satisfaction 30-40% with a recommendation engine. I build vision, agent and full-stack projects.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/shubham-limbachiya",
+      "url": "https://www.linkedin.com/in/shubham-limbachiya"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "portfoliosl.vercel.app",
+      "url": "https://portfoliosl.vercel.app/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "SL-025",
+      "url": "https://github.com/SL-025"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "ArchAlert",
+      "description": "HackSLU 2026 winner: urban safety platform built in 24 hours on 29.9K records.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "ArchReviewer",
+      "description": "DevFest finalist: three AI models review code in parallel into one ranked report.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Explainable-AI-in-Edge-Deployed-Classification",
+      "description": "Compares CNNs and Vision Transformers with ISS, a new explanation stability metric.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Loop-Technical-Evaluation-Playwright-Test-Suite",
+      "description": "Data-driven Playwright tests that check tasks and tags on a demo project board.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    }
+  ],
+  "tools": [
+    "py",
+    "ts",
+    "pytorch",
+    "tensorflow",
+    "fastapi",
+    "react",
+    "aws",
+    "docker",
+    "mongodb"
+  ]
+}
